@@ -22,5 +22,6 @@ window.MARS_AGENTS = [
   { id: 'kunal-verma', name: 'Kunal Verma', title: 'Licensed Real Estate Salesperson', phone: '646-249-0810', email: 'kunalhomes99@gmail.com', photo: 'kunal-verma.jpg' },
   { id: 'michael-babayev', name: 'Michael Babayev', title: 'Licensed Real Estate Salesperson', phone: '917-936-9733', email: 'michaelbabayev19@gmail.com', photo: 'michael-babayev.jpg' },
   { id: 'pauline-clerk', name: 'Pauline Clerk', title: 'Licensed Real Estate Salesperson', phone: '516-459-1926', email: 'paulineclerkrealtor@gmail.com', photo: 'pauline-clerk.jpg' },
-  { id: 'katie-coffey', name: 'Katie Coffey', title: 'Licensed Real Estate Salesperson', phone: '516-417-0877', email: 'katiecoffey1021@gmail.com', photo: 'katie-coffey.jpg' }
+  { id: 'katie-coffey', name: 'Katie Coffey', title: 'Licensed Real Estate Salesperson', phone: '516-417-0877', email: 'katiecoffey1021@gmail.com', photo: 'katie-coffey.jpg' },
+  { id: 'davon-harris', name: 'Davon K. Harris', title: 'Licensed Real Estate Salesperson', phone: '631-704-1252', email: 'davonrea21@gmail.com', photo: 'davon-harris.jpg' }
 ];
